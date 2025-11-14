@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<p>Shoply is a demo storefront built to show front-end features: navigation, forms validation, items lists, and interactive UI using vanilla JS.</p>
+</section>
+
+
+<section id="contact" class="container contact">
+<h2>Contact Us</h2>
+<form id="contactForm" class="form">
+<label>Name <input name="name" id="contactName" required /></label>
+<label>Email <input name="email" id="contactEmail" type="email" required /></label>
+<label>Message <textarea id="contactMessage" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send</button>
+</form>
+</section>
+
+
+</main>
+
+
+<footer class="site-footer">
+<div class="container">&copy; 2025 Shoply. Demo project.</div>
+</footer>
+
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal" aria-hidden="true">
+<div class="modal-content">
+<button class="modal-close" data-close>×</button>
+<h3>Login</h3>
+<form id="loginForm" class="form">
+<label>Email <input id="loginEmail" type="email" required /></label>
+<label>Password <input id="loginPassword" type="password" minlength="6" required /></label>
+<div class="form-row">
+<button class="btn" type="submit">Login</button>
+<button class="btn outline" type="button" id="loginCancel">Cancel</button>
+</div>
+<p class="form-note" id="loginError"></p>
+</form>
+</div>
+</div>
+
+
+<!-- Register Modal -->
+<div id="registerModal" class="modal" aria-hidden="true">
+<div class="modal-content">
+<button class="modal-close" data-close>×</button>
+<h3>Register</h3>
+<form id="registerForm" class="form">
+<label>Full Name <input id="regName" required /></label>
+<label>Email <input id="regEmail" type="email" required /></label>
+<label>Password <input id="regPass" type="password" minlength="6" required /></label>
+<label>Confirm Password <input id="regPass2" type="password" required /></label>
+<div class="form-row">
+<button class="btn" type="submit">Create Account</button>
+<button class="btn outline" type="button" id="regCancel">Cancel</button>
+</div>
+<p class="form-note" id="registerError"></p>
+</form>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
